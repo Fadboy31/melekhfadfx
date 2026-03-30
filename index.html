@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO -->
+  <meta name="description" content="MelekhFad FX — Creative freelancer offering Photography, Graphic Design and Web Development. Bold visuals. Clean code. Zero compromise." />
+  <meta name="keywords" content="MelekhFad FX, creative freelancer, photographer, graphic designer, web developer, Dar es Salaam, Tanzania" />
+  <meta name="author" content="MelekhFad FX" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MelekhFad FX — Creative Studio" />
+  <meta property="og:description" content="Photography. Design. Web Development. Designs that connect across borders." />
+  <meta property="og:type" content="website" />
+
+  <title>MelekhFad FX — Creative Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <h1 class="loader-logo">MelekhFad<span>FX</span></h1>
+      <p class="loader-tagline">Code. Create. Conquer.</p>
+      <div class="loader-bar">
+        <div class="loader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">MelekhFad<span>FX</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">&#9776;</div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>We Create.</h1>
+      <p class="hero-sub">Photography · Graphic Design · Web Development</p>
+      <p class="hero-tagline">Designs that connect across borders.</p>
+      <a href="#work" class="btn">View Portfolio</a>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <h3>Born in Dar es Salaam.<br/>Built for the World.</h3>
+        <p>I'm MelekhFad — a creative freelancer blending visual storytelling, bold design, and clean code into one powerful package. From the streets of Tanzania to screens across the globe, I craft experiences that don't just look good — they connect, convert, and leave a mark.</p>
+        <p>Photography. Branding. Web Development. Three disciplines. One vision. Your story told with impact.</p>
+        <a href="#contact" class="btn">Let's Build Something</a>
+      </div>
+      <div class="about-skills">
+        <div class="skill-bar">
+          <span>Photography & Video</span>
+          <div class="bar"><div class="bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar">
+          <span>Graphic Design & Branding</span>
+          <div class="bar"><div class="bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar">
+          <span>Web Development</span>
+          <div class="bar"><div class="bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS SECTION -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <h3 class="stat-number" data-target="14">0</h3>
+        <p>Projects Done</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number" data-target="3">0</h3>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number" data-target="3">0</h3>
+        <p>Services Offered</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services" id="services">
+    <h2>What I Do</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>📷 Photography & Video</h3>
+        <p>Cinematic visuals that tell your story with impact.</p>
+      </div>
+      <div class="service-card">
+        <h3>🎨 Graphic Design</h3>
+        <p>Branding, logos, and visuals that make you unforgettable.</p>
+      </div>
+      <div class="service-card">
+        <h3>💻 Web Development</h3>
+        <p>Fast, modern websites built from scratch with clean code.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PORTFOLIO SECTION -->
+  <section class="work" id="work">
+    <h2>My Work</h2>
+    <div class="filter-btns">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="video">Video & Ads</button>
+      <button class="filter-btn" data-filter="design">Design</button>
+      <button class="filter-btn" data-filter="web">Web & Apps</button>
+    </div>
+    <div class="work-grid">
+
+      <!-- VIDEO 1 — AGROTECH AD -->
+      <div class="work-item work-video" data-category="video">
+        <video autoplay muted loop>
+          <source src="assets/videos/video-agrotech-ad.mp4" type="video/mp4" />
+        </video>
+        <div class="work-overlay">
+          <span class="work-tag">Client Work</span>
+          <h4>Agrotech Ad</h4>
+          <p>Video Production · Commercial</p>
+        </div>
+        <span class="work-label">▶ Agrotech Advertisement</span>
+      </div>
+
+      <!-- VIDEO 2 — SOCIAL MEDIA AD -->
+      <div class="work-item work-video" data-category="video">
+       <video autoplay muted loop>
+          <source src="assets/videos/video-social-media-ad.mp4" type="video/mp4" />
+        </video>
+        <div class="work-overlay">
+          <span class="work-tag">Social Media</span>
+          <h4>Social Media Ad</h4>
+          <p>Video Content · Digital Marketing</p>
+        </div>
+        <span class="work-label">▶ Social Media Content</span>
+      </div>
+
+      <!-- VIDEO 3 — GRADE MANAGER -->
+      <div class="work-item work-video" data-category="web">
+       <video autoplay muted loop>
+          <source src="assets/videos/video-grade-manager.mp4" type="video/mp4" />
+        </video>
+        <div class="work-overlay">
+          <span class="work-tag">Web App</span>
+          <h4>Grade Manager</h4>
+          <p>JavaScript · HTML · CSS</p>
+        </div>
+        <span class="work-label">▶ Grade Manager App</span>
+      </div>
+
+      <!-- VIDEO 4 — CALCULATOR -->
+      <div class="work-item work-video" data-category="web">
+        <video autoplay muted loop></video>
+          <source src="assets/videos/video-calculator.mp4" type="video/mp4" />
+        </video>
+        <div class="work-overlay">
+          <span class="work-tag">Web App</span>
+          <h4>Calculator</h4>
+          <p>JavaScript · HTML · CSS</p>
+        </div>
+        <span class="work-label">▶ Calculator App</span>
+      </div>
+
+      <!-- VIDEO 5 — TO-DO APP -->
+      <div class="work-item work-video" data-category="web">
+        <video autoplay muted loop>
+          <source src="assets/videos/video-to-do-app.mp4" type="video/mp4" />
+        </video>
+        <div class="work-overlay">
+          <span class="work-tag">Web App</span>
+          <h4>To-Do App</h4>
+          <p>JavaScript · HTML · CSS</p>
+        </div>
+        <span class="work-label">▶ To-Do App</span>
+      </div>
+
+      <!-- VIDEO 6 -->
+      <div class="work-item work-video" data-category="video">
+       <video autoplay muted loop>
+          <source src="assets/videos/video-6.mp4" type="video/mp4" />
+        </video>
+        <div class="work-overlay">
+          <span class="work-tag">Video</span>
+          <h4>Video Project</h4>
+          <p>Video Production · Creative</p>
+        </div>
+        <span class="work-label">▶ Video Project</span>
+      </div>
+
+      <!-- PHOTO — POSTER 1 -->
+      <div class="work-item photo-poster-1" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Design</span>
+          <h4>Client Poster</h4>
+          <p>Graphic Design · Print</p>
+        </div>
+        <span class="work-label">🎨 Poster Design</span>
+      </div>
+
+      <!-- PHOTO — POSTER 2 -->
+      <div class="work-item photo-poster-2" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Design</span>
+          <h4>Client Poster</h4>
+          <p>Graphic Design · Print</p>
+        </div>
+        <span class="work-label">🎨 Poster Design</span>
+      </div>
+
+      <!-- PHOTO — POSTER 3 -->
+      <div class="work-item photo-poster-3" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Design</span>
+          <h4>Client Poster</h4>
+          <p>Graphic Design · Print</p>
+        </div>
+        <span class="work-label">🎨 Poster Design</span>
+      </div>
+
+      <!-- PHOTO — LOGO 1 -->
+      <div class="work-item photo-logo-1" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Branding</span>
+          <h4>Logo Design</h4>
+          <p>Brand Identity · Logo</p>
+        </div>
+        <span class="work-label">🎨 Logo Design</span>
+      </div>
+
+      <!-- PHOTO — LOGO 2 -->
+      <div class="work-item photo-logo-2" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Branding</span>
+          <h4>Logo Design</h4>
+          <p>Brand Identity · Logo</p>
+        </div>
+        <span class="work-label">🎨 Logo Design</span>
+      </div>
+
+      <!-- PHOTO — DESIGN 1 -->
+      <div class="work-item photo-design-1" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Design</span>
+          <h4>Creative Design</h4>
+          <p>Graphic Design · Digital</p>
+        </div>
+        <span class="work-label">🎨 Creative Design</span>
+      </div>
+
+      <!-- PHOTO — DESIGN 2 -->
+      <div class="work-item photo-design-2" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Design</span>
+          <h4>Creative Design</h4>
+          <p>Graphic Design · Digital</p>
+        </div>
+        <span class="work-label">🎨 Creative Design</span>
+      </div>
+
+      <!-- PHOTO — DESIGN 3 -->
+      <div class="work-item photo-design-3" data-category="design">
+        <div class="work-overlay">
+          <span class="work-tag">Design</span>
+          <h4>Creative Design</h4>
+          <p>Graphic Design · Digital</p>
+        </div>
+        <span class="work-label">🎨 Creative Design</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p>"MelekhFad FX transformed our brand completely. The creativity and attention to detail is on another level."</p>
+        <h4>— Sarah K., CEO at StartupCo</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"Our website went from basic to breathtaking. Best investment we made for our business this year."</p>
+        <h4>— James M., EventCo Director</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"The photos from our brand shoot exceeded every expectation. MelekhFad just gets the vision."</p>
+        <h4>— Amina T., Fashion Designer</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <h2>Let's Build Something</h2>
+    <p>Got a project in mind? I'm currently accepting new clients for 2026.</p>
+    <div class="contact-grid">
+
+      <!-- LEFT — INFO -->
+      <div class="contact-info">
+        <div class="contact-item">
+          <span>📧</span>
+          <a href="mailto:melekhfadfx@gmail.com">melekhfadfx@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span>📍</span>
+          <p>Dar es Salaam, Tanzania 🇹🇿</p>
+        </div>
+        <div class="contact-item">
+          <span>🌍</span>
+          <p>Available for remote projects worldwide</p>
+        </div>
+        <div class="contact-item">
+          <span>⏱️</span>
+          <p>Response within 24 hours</p>
+        </div>
+      </div>
+
+      <!-- RIGHT — FORM -->
+      <div class="contact-form">
+        <div class="form-group">
+          <input
+            type="text"
+            id="contact-name"
+            placeholder="Your Name"
+            class="form-input"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <input
+            type="email"
+            id="contact-email"
+            placeholder="Your Email"
+            class="form-input"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <select id="contact-service" class="form-input" required>
+            <option value="" disabled selected>Select Project Type</option>
+            <option value="Photography / Video">📷 Photography / Video</option>
+            <option value="Graphic Design / Branding">🎨 Graphic Design / Branding</option>
+            <option value="Web Development">💻 Web Development</option>
+            <option value="Full Package">🔥 Full Package</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea
+            id="contact-message"
+            class="form-input"
+            rows="5"
+            placeholder="Tell me about your project..."
+            required
+          ></textarea>
+        </div>
+        <button class="btn" id="submit-btn">
+          Start a Project →
+        </button>
+        <p class="form-msg" id="form-msg"></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 MelekhFad FX. All rights reserved.</p>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/255624888418" target="_blank"
+  rel="noopener noreferrer" class="whatsapp-float"
+  title="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="white" width="28px" height="28px" aria-label="WhatsApp">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
